@@ -1,3 +1,2 @@
 <?php
-
-echo "sou lindo";
+    echo "sou lindo";
